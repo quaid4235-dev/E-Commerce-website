@@ -122,10 +122,3 @@ Serve the backend in production with `npm start` inside `server/` (ensure `NODE_
 | "Too many authentication attempts" | Auth endpoints are rate-limited (30 requests/15 min) — wait, or restart the server in development |
 | Admin routes return 403 | Make sure you ran `npm run create-admin` and are logged in with that account, not a regular registered account |
 | Product images don't show | Seed data uses placeholder SVGs in `client/public/images/`; replace with real images via the admin product form (upload) for production use |
-
-## Submission Checklist (CodeAlpha)
-
-- [ ] Push this repository to GitHub as `SHOPORA`
-- [ ] Record a short video walkthrough of the working app
-- [ ] Post the video to LinkedIn, tagging @CodeAlpha, with the GitHub repo link
-- [ ] Submit via the official CodeAlpha submission form
